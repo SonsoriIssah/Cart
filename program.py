@@ -13,6 +13,7 @@ cart = ["Ankara fabric", "Plantain chips (pack)", "Palm oil (1L)", "Fufu portion
 total = 0
 count ={}
 first = 1
+#Calcukate the toal price and the number of products
 for i in cart:
     if i in products:
         
