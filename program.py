@@ -13,7 +13,7 @@ cart = ["Ankara fabric", "Plantain chips (pack)", "Palm oil (1L)", "Fufu portion
 total = 0
 count ={}
 first = 1
-#Calcukate the toal price and the number of products
+#Calculate the toal price and the number of products
 for i in cart:
     if i in products:
         
@@ -25,19 +25,21 @@ for i in cart:
             count[i]+= 1
         else:
             count[i] = 1
+    else:
+        print(f'{i} not found in cart')
 
 discount = 1
 if total> 200:
-    discount = 0.9
+    discount = 10
 elif 100<total<=200:
-    discount = 0.95
+    discount = 5
 else:
     discount = 1
 
 message = f"""
 Items bought:{count}
 Subtotal = {total}
-Discount = {discount}
-Amount Payable = {total*discount}
+Discount = {discount}%
+Amount Payable = {(total*discount)-total}
 """
 print(message)
